@@ -1,0 +1,24 @@
+---
+title: "Abstract submission"
+output:
+  html_document:
+    theme: cosmo
+---
+
+```{=html}
+<style type="text/css">
+h1.title {
+  font-size: 36px;
+  color: DarkRed;
+  text-align: center;
+}
+</style>
+```
+
+
+Abstract submissions is open until 5nd March 2027. You can submit your abstract via this link (ADD LINK!)
+
+Abstract requirements: ADD REQUIREMENTS!
+
+If you have any queries, please reach out to [Aritra Mukherjee](mailto:aritra.mukherjee@newcastle.ac.uk).
+

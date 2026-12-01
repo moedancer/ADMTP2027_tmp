@@ -1,0 +1,53 @@
+---
+title: "Workshop venue"
+output:
+  html_document:
+    theme: cosmo
+---
+
+<!-- <style type="text/css"> -->
+
+<!-- body { -->
+
+<!--  background-image: url("coming_soon.jpg"); -->
+
+<!--  background-position: center top; -->
+
+<!--  background-size: 100% auto; -->
+
+<!-- } -->
+
+<!-- </style>  -->
+
+```{=html}
+<style type="text/css">
+h1.title {
+  font-size: 36px;
+  color: DarkRed;
+  text-align: center;
+}
+</style>
+```
+
+<br/>
+
+<img id="venue" src="images/faculty_building.jpg" alt="Faculty Building" width="400" height="270">
+<style type="text/css">
+    #venue {
+        display: block;
+        margin-left: auto;
+        margin-right: auto }
+</style>
+
+<br/>
+
+
+
+[Urban Sciences Building](https://maps.app.goo.gl/2Se8kQMLCoSiuY9H9)<br>
+1 Science Square<br>
+Newcastle Helix<br>
+Newcastle upon Tyne<br>
+United Kingdom <br>
+NE4 5TG
+
+ 

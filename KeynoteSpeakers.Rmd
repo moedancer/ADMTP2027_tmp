@@ -1,0 +1,125 @@
+---
+title: "Keynote Speakers"
+output:
+  html_document:
+    theme: cosmo
+---
+
+
+```{=html}
+<style type="text/css">
+h1.title {
+  font-size: 36px;
+  color: DarkRed;
+  text-align: center;
+}
+</style>
+```
+ 
+
+```{r setup, include=FALSE}
+library(ggplot2)
+library(cowplot)  # For plot_grid
+library(png)      # If images are PNGs
+library(grid)     # For rasterGrob    
+
+# Load the images
+img1 <- readPNG("images/CorneliaKunz.png")
+img2 <- readPNG("images/AA.png")
+
+# Convert to grobs
+grob1 <- rasterGrob(img1, interpolate = TRUE)
+grob2 <- rasterGrob(img2, interpolate = TRUE)
+
+# Wrap each grob in a plot with text underneath
+p1 <- ggdraw() +
+  draw_grob(grob1, x = 0.05, y = 0.2, width = 0.9, height = 0.8) +
+  draw_label("Dr. Cornelia Kunz", 
+             y = 0.16, size = 12, hjust = 0.5) +
+  draw_label("Senior Principal Methodology Statistician \nBoehringer Ingelheim",
+             y = 0.1, size = 10, hjust = 0.5,fontface = "italic",color = "gray40") +
+  theme(plot.margin = margin(0, 0.25, 0, 0.25, "in")) # adds spacing around
+
+p2 <- ggdraw() +
+  draw_grob(grob2, x = 0.05, y = 0.2, width = 0.9, height = 0.8) +
+  draw_label("Prof. Anthony Atkinson", 
+             y = 0.16, size = 12, hjust = 0.5) +
+  draw_label("Emeritus Professor \n London School of Economics and Political Science",
+             y = 0.1, size = 10, hjust = 0.5,fontface = "italic",color = "gray40") +
+  theme(plot.margin = margin(0, 0.25, 0, 0.25, "in")) # adds spacing around
+
+# Combine side-by-side with equal width and some spacing
+plot_grid(p2, p1, nrow = 1, rel_widths = c(0.5, 0.5))
+
+```
+
+ 
+<img src="KeynoteSpeakers_files/figure-html/setup-1.png" 
+      height= "500" 
+      style="display:block; margin:auto;" >
+      
+      
+
+<style>
+.speakers {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;   /* keeps both columns aligned at the top */
+}
+
+.speaker {
+  flex: 1;
+  text-align: justify;
+}
+
+.speaker h3 {
+  color: DarkRed;
+  margin-top: 0;
+}
+
+.speaker .name {
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: block;
+}
+</style>
+<div class="speakers">
+
+<div class="speaker">
+
+<h3>Keynote talk 1: Optimality, Loss and Stepped-wedge Designs</h3>
+
+<span class="name">Prof. Anthony C. Atkinson</span>
+
+The procedures of optimum experimental design provide clear methods for the balancing of prognostic factors in sequential clinical trials. Different criteria are available if the quantity of interest is (i) all the parameters in the model of the responses, or (ii) the two (or more) treatment parameters or, (iii) a contrast in the parameters, for example the difference between placebo and treatment. However, these rules are deterministic. Once the prognostic factors for a new patient are known, together with the summary statistics from previous allocations in the trial, it is known which treatment will be allocated. Randomization of some kind is often needed to reduce selection bias, that is the probability of correctly guessing the next treatment to be allocated. 
+
+However, randomization introduces a loss in information about the values of the parameters, by increasing the variance of the parameter estimates. Reduction of selection bias is thus in conflict with statistical efficiency. The talk will review the procedures for estimating bias and loss for several different allocation rules. In some cases there are asymptotic results for these quantities. In other cases results are found by simulation. An admissible design, if such exists, is one which has the lowest values of both loss and bias (Sverdlov and Ryeznik, 2024). 
+
+The procedures of optimal experimental design can be extended to the design of stepped-wedge trials. In the original formulation there is a single treatment and a placebo; patients are divided into cohorts of the same size, each switching from placebo to treatment at a specified distinct time point. The talk will describe the application of optimal design methods to determine the best size of the cohorts. A sideline of the results is the relationship, in this context, between optimal designs for all the parameters in the model and for just the treatment effects.
+
+
+
+</div>
+
+<div class="speaker">
+
+<h3>Keynote talk 2: Multiple Questions = Multiple Testing?</h3>
+
+<span class="name">Dr. Cornelia Kunz</span>
+
+Controlling the family‑wise error rate (FWER) remains a cornerstone requirement for confirmatory Phase 3 clinical trials. This challenge is growing as modern development programs increasingly assess multiple endpoints, dose levels, or patient subgroups.
+
+In this work, we focus on a special yet practically relevant constellation involving primary and key secondary endpoints: a continuous primary endpoint complemented by at least one dichotomized version of the same measurement—commonly referred to as a responder analysis. In many situations, responder definitions use multiple thresholds, which naturally leads to multiple hypothesis tests.
+
+Additional complexity arises when two continuous endpoints are collected and subsequently dichotomized, and the resulting continuous and/or dichotomized variables are used as primary and key secondary endpoints. In settings with two dichotomized endpoints, we examine the important differences between combining the two responder endpoints into a single endpoint using a logical AND rule, and treating the two responder endpoints as co‑primary endpoints that must both achieve statistical significance.
+
+When combining continuous and dichotomized endpoints derived from the same underlying measurements, a key question emerges: Does this scenario constitute a true multiple testing problem, and if so, how should it be addressed?
+
+In contrast, when working with two dichotomized endpoints, the central question becomes: What are the (potentially subtle) differences between analyzing them as a single combined endpoint versus adopting a co‑primary testing strategy, and what additional analytical strategies might be available? Understanding these distinctions is crucial, as they have direct implications for statistical power, clinical interpretability, and the control of multiplicity in confirmatory development programs.
+
+
+
+</div>
+
+</div>
+

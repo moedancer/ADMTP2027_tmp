@@ -1,0 +1,72 @@
+
+---
+title: "Registration"
+output:
+  html_document:
+    theme: cosmo
+---
+
+<!-- <style type="text/css"> -->
+
+<!-- body { -->
+
+<!--  background-image: url("coming_soon.jpg"); -->
+
+<!--  background-position: center top; -->
+
+<!--  background-size: 100% auto; -->
+
+<!-- } -->
+
+<!-- </style>  -->
+
+```{=html}
+<style type="text/css">
+h1.title {
+  font-size: 36px;
+  color: DarkRed;
+  text-align: center;
+}
+</style>
+```
+
+## Registration Dates
+
+<hr>
+
+Registration for the workshop starts from January 5, 2026. The last date to register will be May 30, 2026.
+
+<br>
+
+## Registration Process
+
+<hr>
+
+Please follow this [link](https://webstore.ncl.ac.uk/conferences-and-events/faculty-of-medical-sciences/population-and-health-sciences-institute/adaptive-designs-multiple-testing-procedures-workshop-2026) to register for the workshop and courses.
+
+**Conference Registration fees:** 
+<ul>
+  <li> Registration Fees for academic/industry attendees: £60   </li>
+  <li> Registration Fees for members of IBS: £50   </li>
+  <li> Registration Fees for students: £40   </li>
+</ul>
+
+
+**Short course registration fees** (further details about the course can be found [here](https://admtp.github.io/ADMTP2026/course.html))
+<ul>
+  <li> Registration Fees for a single course: £100   </li>
+  <li> Registration Fees for both courses: £175   </li>
+</ul>
+
+
+**Conference Dinner:** £50 
+
+<br>
+
+## Contact Information
+
+<hr>
+
+If you have any questions or need further assistance regarding registration, please contact us at [aritra.mukherjee@newcastle.ac.uk](mailto:aritra.mukherjee@newcastle.ac.uk).
+
+We look forward to welcoming you to the conference!

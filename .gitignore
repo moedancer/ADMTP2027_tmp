@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+Thumbs.db
+
+# Auto-generated outputs from rmarkdown::render_site()
+site_libs/
+*.html
+*_files/
